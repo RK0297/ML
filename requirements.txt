@@ -1,0 +1,24 @@
+# Core ML Libraries
+pandas
+numpy
+scikit-learn
+xgboost==1.7.6  # Version 1.7.6 for SHAP compatibility (v2.x has issues)
+imbalanced-learn
+
+# Visualization
+matplotlib
+seaborn
+plotly>=5.0.0
+plotly-express
+
+# Explainability & Association Rules
+shap
+mlxtend
+
+# Web Framework
+streamlit>=1.28.0
+streamlit-aggrid  # Optional: for advanced table features
+
+# Utilities
+joblib
+pillow  # For image handling
