@@ -217,20 +217,6 @@ Groups customers into risk segments based on behavioral patterns.
 - Cluster 1: Medium tenure (25 months), Medium charges ($65) → 20% churn (Medium Risk)
 - Cluster 2: High tenure (60 months), Low charges ($45) → 8% churn (Low Risk)
 
-### K-Modes Clustering (Optional)
-
-**For categorical data only:**
-- Uses mode (most frequent value) instead of mean
-- Hamming distance: Count of mismatched categories
-- Huang initialization for better starting points
-- Identifies service combination patterns
-
-### K-Prototypes Clustering (Optional)
-
-**For mixed data types:**
-- Combines K-Means (numerical) + K-Modes (categorical)
-- Weighted distance: `numerical_distance + gamma * categorical_distance`
-- Most comprehensive clustering approach
 
 ### Risk Category Assignment
 
